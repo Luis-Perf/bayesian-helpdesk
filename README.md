@@ -1,5 +1,4 @@
-# Bayesian Helpdesk 🇧🇷
-
+# Bayesian Helpdesk
 Projeto em Python para **classificar automaticamente tickets de helpdesk**, usando **Naive Bayes** e **TF‑IDF**.  
 Para cada ticket de texto, o sistema prevê:
 
