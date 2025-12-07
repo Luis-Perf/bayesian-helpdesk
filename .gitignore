@@ -1,0 +1,54 @@
+# --- Ambientes virtuais ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python cache/artefatos ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyd
+*.so
+*.dylib
+
+# --- Logs e dados temporários ---
+*.log
+*.tmp
+*.temp
+
+# --- Ferramentas de teste/coverage ---
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+htmlcov/
+
+# --- Configs de editor/IDE ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Arquivos de sistema ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Arquivos de dados pesados (exemplo) ---
+# Se quiser versionar só o dataset processado, comente/descomente conforme necessidade.
+data/raw/*
+!data/raw/.gitkeep
+
+# Mantém os processados só se forem leves. Se forem grandes, ignore também:
+# data/processed/*
+# !data/processed/.gitkeep
+
+# --- Modelos treinados ---
+models/*.joblib
+
+# --- Outros ---
+*.sqlite3
+*.db
+.env
+.env.*
